@@ -1,8 +1,8 @@
 # Status Island
+![Status Island screenshot](assets/Screenshot%202026-11-30%20015200.png)
+
 
 A status island that lives behind a thin glowing line at the top centre of your screen. It never opens by itself.
-
-![Status Island screenshot](assets/Screenshot%202026-11-30%20015200.png)
 
 ## Run it
 
