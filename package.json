@@ -1,0 +1,41 @@
+{
+  "name": "status-island",
+  "version": "1.0.0",
+  "description": "A cursor-triggered status island: RAM hogs, camera/mic use, music, and system sensors.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "dependencies": {
+    "systeminformation": "^5.23.5"
+  },
+  "devDependencies": {
+    "electron": "^44.5.1",
+    "electron-builder": "^26.15.3"
+  },
+  "build": {
+    "appId": "com.local.statusisland",
+    "productName": "Status Island",
+    "files": [
+      "main.js",
+      "preload.js",
+      "collectors.js",
+      "extras.js",
+      "renderer/**",
+      "assets/**"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "assets/icon.png"
+    },
+    "mac": {
+      "target": "dmg",
+      "icon": "assets/icon.png"
+    },
+    "linux": {
+      "target": "AppImage",
+      "icon": "assets/icon.png"
+    }
+  }
+}
