@@ -72,3 +72,30 @@ I have not measured this on your PC, so treat these as design intentions, not nu
 - **Quit, Kill, Close app** end the process immediately and lose unsaved work, so each needs a second click.
 - **Your commands** run exactly as you type them, in the repository folder if you chose one.
 - **Platforms:** built mainly for Windows. Device pop-ups, Bluetooth battery, mic mute, Wi-Fi and Bluetooth toggles are Windows only.
+
+
+## License
+
+Copyright (c) 2026 Shahid Afridi. All rights reserved.
+
+This project is licensed under the PolyForm Noncommercial License 1.0.0.
+
+You are welcome to:
+
+* Download, install and use Status Island on your personal computer.
+* Explore, study and experiment with the source code.
+* Modify and customize the project for personal use.
+* Share the original or modified project for noncommercial purposes, provided you comply with the license terms.
+
+Restrictions
+
+* Commercial use is not permitted without prior written permission from the copyright holder.
+* You may not sell, rent, sublicense or commercially redistribute this project or modified versions.
+* You may not include this project in a commercial product or service without separate permission.
+* You must preserve the required copyright notices and include a copy of the license or its URL when distributing the software.
+
+For commercial licensing or other permissions, please contact the copyright holder.
+
+Full license: [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0)
+
+See the LICENSE file for the complete terms.
