@@ -1,6 +1,6 @@
 # Status Island
 <p align="center">
-  <img src="assets/Screenshot%202026-11-30%20015200.png" alt="Status Island screenshot" width="700">
+  <img src="desktop-control-center-readme.png" alt="Status Island screenshot" width="700">
 </p>
 
 
